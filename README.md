@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Garfunkle 👋
 
-<!--
-**garfunklebaloria28/garfunklebaloria28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning data analysis in Zagreb, Croatia.
 
-Here are some ideas to get you started:
+## What I'm learning
+- Python for data analysis
+- Excel and Google Sheets
+- SQL
+- Charts and dashboards
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My projects
+- **Sample catering sales dashboard** — bookings, revenue, food cost, best menus, and busy days, made with sample data only
+- More small practice projects coming soon
+
+## My goal
+To become a data analyst and help a team make good decisions with clear, simple numbers.
+
+> I only use sample or public data in my practice projects.
