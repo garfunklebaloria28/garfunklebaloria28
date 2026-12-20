@@ -9,7 +9,7 @@ I'm learning data analysis in Zagreb, Croatia.
 - Charts and dashboards
 
 ## My projects
-- **Sample catering sales dashboard** — bookings, revenue, food cost, best menus, and busy days, made with sample data only
+- [**Sample catering sales dashboard**](https://github.com/garfunklebaloria28/sample--catering-dashboard) — bookings, revenue, food cost, best menus, and busy days, made with sample data only
 - More small practice projects coming soon
 
 ## My goal
